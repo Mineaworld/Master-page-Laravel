@@ -1,24 +1,75 @@
-*.log
-.DS_Store
-.env
-.env.backup
-.env.production
-.phpactor.json
-.phpunit.result.cache
-/.fleet
-/.idea
-/.nova
-/.phpunit.cache
-/.vscode
-/.zed
-/auth.json
-/node_modules
-/public/build
+# Laravel & PHP - recommended ignores
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Public assets & build artifacts
 /public/hot
+/public/build
 /public/storage
-/storage/*.key
-/storage/pail
-/vendor
-Homestead.json
+
+# Environment & sensitive files
+.env
+.env.*
+!.env.example
+temp_key.txt
+/auth.json
+
+# Laravel storage & cache
+/storage/*
+!/storage/.gitignore
+/bootstrap/cache/
+
+# Composer
+composer.phar
+
+# Logs, DBs, and misc artifacts
+*.log
+*.sql
+*.sqlite
+
+# Node / package manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Test & coverage
+.phpunit.result.cache
+.phpunit.cache
+coverage/
+build/
+
+# IDEs and editors
+/.idea/
+/.vscode/
+/.fleet/
+/.nova/
+/.zed/
+
+# Editor swap/temp files
+*.swp
+*.swo
+*~
+
+# Cache & generated files
+*.cache
+.cache/
+.php_cs.cache
+
+# Vagrant & Homestead
+/.vagrant/
 Homestead.yaml
+Homestead.json
+
+# OS files
+.DS_Store
 Thumbs.db
+ehthumbs.db
+Icon?
+
+# Other project-specific
+/storage/pail
+
+# End of file
