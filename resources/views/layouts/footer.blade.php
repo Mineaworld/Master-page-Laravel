@@ -25,6 +25,9 @@
                     <li><a href="{{ url('/about') }}" style="display: flex; align-items: center; margin-bottom: 0.75rem;">
                         <i class="fas fa-info-circle" style="margin-right: 0.5rem; color: var(--primary-400);"></i>About
                     </a></li>
+                    <li><a href="{{ url('/blog') }}" style="display: flex; align-items: center; margin-bottom: 0.75rem;">
+                        <i class="fas fa-book-open" style="margin-right: 0.5rem; color: var(--primary-400);"></i>Blog
+                    </a></li>
                     <li><a href="{{ url('/contact') }}" style="display: flex; align-items: center; margin-bottom: 0.75rem;">
                         <i class="fas fa-envelope" style="margin-right: 0.5rem; color: var(--primary-400);"></i>Contact
                     </a></li>

@@ -37,6 +37,16 @@ class PagesController extends Controller
     }
 
     /**
+     * Display the blog page.
+     *
+     * @return \Illuminate\View\View
+     */
+    public function blog()
+    {
+        return view('blog');
+    }
+
+    /**
      * Handle contact form submission.
      *
      * @param  \Illuminate\Http\Request  $request
